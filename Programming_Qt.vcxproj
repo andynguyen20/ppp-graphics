@@ -101,7 +101,7 @@
     <ClCompile Include="Window.cpp" />
     <ClCompile Include="Graph.cpp" />
     <ClCompile Include="GUI.cpp" />
-    <ClCompile Include="exercises\ch10\ex02.cpp" />
+    <ClCompile Include="exercises\ch10\ex01.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="PPP\Graph.h" />
