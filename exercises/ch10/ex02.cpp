@@ -1,12 +1,23 @@
-#include "PPP/Graph.h"
+#include "PPP/Simple_window.h"
 #include "PPP/Window.h"
 
-using namespace Graph_lib;
-int main(int /*argc*/, char* /*argv*/[])
+int main()
 {
-    Application app;
-    Window window({ 20, 20 }, 600, 400, "Main window");
-    Text text({ 150, 20 }, "Well hello there but different!");
-    window.attach(text);
-    app.gui_main();
+	using namespace Graph_lib;
+
+	Application app;
+
+	Point tl{ 100, 100 };
+
+	Simple_window win{ tl, 800, 600, "Canvas" };
+
+	Rectangle rect{ Point{200, 200}, Point{300, 230} };
+	win.attach(rect);
+
+	Text howdy{ Point{220, 205}, "Howdy!" };
+
+	win.attach(howdy);
+
+
+	win.wait_for_button();
 }
